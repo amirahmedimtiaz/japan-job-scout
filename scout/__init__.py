@@ -1,0 +1,1 @@
+"""Japan Job Scout package."""

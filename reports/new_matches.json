@@ -1,0 +1,657 @@
+[
+  {
+    "company": "PayPay",
+    "title": "Backend Engineer",
+    "url": "https://job-boards.greenhouse.io/paypay/jobs/5683668004",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 91,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": 4,
+    "skills": [
+      "python",
+      "go",
+      "java",
+      "spring boot",
+      "spark",
+      "bigquery"
+    ],
+    "source": "greenhouse"
+  },
+  {
+    "company": "PayPay",
+    "title": "Cloud Platform Engineer (DB Specialist)",
+    "url": "https://job-boards.greenhouse.io/paypay/jobs/4919371004",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 90,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": 3,
+    "skills": [
+      "python",
+      "go",
+      "sql",
+      "aws",
+      "kubernetes",
+      "docker"
+    ],
+    "source": "greenhouse"
+  },
+  {
+    "company": "Wayve AI",
+    "title": "Data Engineer, Application Software",
+    "url": "https://japan-dev.com/jobs/wayve-ai/wayve-ai-data-engineer-application-software-tlpeh1",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 88,
+    "role_category": "Data Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "python",
+      "spark",
+      "sql",
+      "pyspark",
+      "airflow",
+      "data pipeline"
+    ],
+    "source": "japandev"
+  },
+  {
+    "company": "HENNGE",
+    "title": "Senior Software Engineer (Backend/Infrastructure) - HENNGE Secure Transfer",
+    "url": "https://japan-dev.com/jobs/hennge/hennge-senior-software-engineer-backend--infrastructure---hennge-secure-transfer-w89j99",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 85,
+    "role_category": "Backend Engineer",
+    "salary": "¥8.5M ~ ¥12.5M",
+    "yoe_min": 3,
+    "skills": [
+      "python",
+      "go",
+      "aws",
+      "kubernetes",
+      "postgresql",
+      "terraform"
+    ],
+    "source": "japandev"
+  },
+  {
+    "company": "Woven by Toyota",
+    "title": "ML Platform Engineer, AD/ADAS",
+    "url": "https://jobs.lever.co/woven-by-toyota/91b6634f-8266-4861-b6ca-573028b0f4a4",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 83,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": 3,
+    "skills": [
+      "python",
+      "spark",
+      "airflow",
+      "snowflake",
+      "aws",
+      "kubernetes"
+    ],
+    "source": "lever"
+  },
+  {
+    "company": "Money Forward",
+    "title": "Backend Developer (Kotlin/Java + Spring Boot)",
+    "url": "https://japan-dev.com/jobs/money-forward/money-forward-backend-developer-kotlinjava--spring-boot-money-forward-x-tokyo-3m0esq",
+    "bucket": "Tier B: ¥7.5M+ Qualified Match",
+    "score": 81,
+    "role_category": "Backend Engineer",
+    "salary": "¥6.4M ~ ¥9.5M",
+    "yoe_min": null,
+    "skills": [
+      "java",
+      "spring boot",
+      "kafka",
+      "aws",
+      "azure",
+      "kubernetes"
+    ],
+    "source": "japandev"
+  },
+  {
+    "company": "Mercari",
+    "title": "Software Engineer, Platform Engineering - AI/GPU Infra (On-Prem) - Mercari",
+    "url": "https://apply.workable.com/j/81BDF5DEEB",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 79,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "python",
+      "go",
+      "aws",
+      "gcp",
+      "kubernetes",
+      "microservices"
+    ],
+    "source": "workable"
+  },
+  {
+    "company": "PayPay",
+    "title": "Cloud Platform Engineer",
+    "url": "https://job-boards.greenhouse.io/paypay/jobs/5471535004",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 79,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "python",
+      "go",
+      "aws",
+      "gcp",
+      "azure",
+      "kubernetes"
+    ],
+    "source": "greenhouse"
+  },
+  {
+    "company": "PayPay",
+    "title": "Backend Engineer (Core Banking & Product Features)",
+    "url": "https://japan-dev.com/jobs/paypay/paypay-backend-engineer-core-banking--product-features-l4fzf4",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 79,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "java",
+      "spring boot",
+      "kafka",
+      "aws",
+      "kubernetes",
+      "docker"
+    ],
+    "source": "japandev"
+  },
+  {
+    "company": "PayPay Card",
+    "title": "Platform Engineer",
+    "url": "https://job-boards.greenhouse.io/paypaycard/jobs/4677658008",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 79,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "python",
+      "go",
+      "kafka",
+      "aws",
+      "gcp",
+      "azure"
+    ],
+    "source": "greenhouse"
+  },
+  {
+    "company": "PayPay Card Corporation",
+    "title": "Backend Engineer",
+    "url": "https://www.tokyodev.com/companies/paypay-card-corporation/jobs/backend-engineer",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 79,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "java",
+      "spring boot",
+      "kafka",
+      "aws",
+      "microservices",
+      "grpc"
+    ],
+    "source": "tokyodev"
+  },
+  {
+    "company": "Appier",
+    "title": "Data Scientist, Analytics - Tokyo,Japan.",
+    "url": "https://job-boards.greenhouse.io/appier/jobs/8179099",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 78,
+    "role_category": "Data Analyst / BI",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": 3,
+    "skills": [
+      "python",
+      "sql",
+      "pyspark",
+      "tableau",
+      "looker"
+    ],
+    "source": "greenhouse"
+  },
+  {
+    "company": "PayPay",
+    "title": "Cloud Platform Engineer (K8S&NW Specialist)",
+    "url": "https://job-boards.greenhouse.io/paypay/jobs/5583571004",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 77,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "python",
+      "go",
+      "aws",
+      "kubernetes",
+      "terraform"
+    ],
+    "source": "greenhouse"
+  },
+  {
+    "company": "Treasure AI",
+    "title": "Senior Software Engineer - Realtime and Personalization Team",
+    "url": "https://japan-dev.com/jobs/treasure-data/treasure-ai-senior-software-engineer---realtime-and-personalization-team-5s4eoc",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 77,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "go",
+      "java",
+      "aws",
+      "gcp",
+      "azure",
+      "microservices"
+    ],
+    "source": "japandev"
+  },
+  {
+    "company": "Mujin",
+    "title": "Platform Engineer",
+    "url": "https://japan-dev.com/jobs/mujin/mujin-platform-engineer-2be9pm",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 77,
+    "role_category": "Backend Engineer",
+    "salary": "¥8M ~ ¥11M",
+    "yoe_min": null,
+    "skills": [
+      "python",
+      "go",
+      "kubernetes",
+      "docker"
+    ],
+    "source": "japandev"
+  },
+  {
+    "company": "PayPay",
+    "title": "Senior Data Scientist, Credit Modeling",
+    "url": "https://job-boards.greenhouse.io/paypay/jobs/5020968004",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 76,
+    "role_category": "Data Analyst / BI",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "python",
+      "spark",
+      "sql",
+      "bigquery",
+      "databricks",
+      "kafka"
+    ],
+    "source": "greenhouse"
+  },
+  {
+    "company": "Lunaris",
+    "title": "Software Engineer",
+    "url": "https://www.tokyodev.com/companies/lunaris/jobs/software-engineer",
+    "bucket": "Tier B: ¥7.5M+ Qualified Match",
+    "score": 75,
+    "role_category": "Backend Engineer",
+    "salary": "¥4.5M–¥8.0M",
+    "yoe_min": 2,
+    "skills": [
+      "sql",
+      "aws",
+      "gcp",
+      "azure",
+      "postgresql"
+    ],
+    "source": "tokyodev"
+  },
+  {
+    "company": "Mercari",
+    "title": "Senior Software Engineer, Agentic AI Platform - Mercari",
+    "url": "https://apply.workable.com/j/05994213A3",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 74,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "python",
+      "go",
+      "bigquery",
+      "kubernetes",
+      "looker",
+      "terraform"
+    ],
+    "source": "workable"
+  },
+  {
+    "company": "Mercari",
+    "title": "Senior Software Engineer, Autonomous Cloud Network - Mercari",
+    "url": "https://apply.workable.com/j/315EC3EA7F",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 74,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "python",
+      "go",
+      "aws",
+      "gcp",
+      "kubernetes",
+      "microservices"
+    ],
+    "source": "workable"
+  },
+  {
+    "company": "Mercari",
+    "title": "Senior Software Engineer, Developer Platform Enablement - Mercari",
+    "url": "https://apply.workable.com/j/5A5921C285",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 74,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "python",
+      "go",
+      "bigquery",
+      "kubernetes",
+      "rest",
+      "terraform"
+    ],
+    "source": "workable"
+  },
+  {
+    "company": "Jamm",
+    "title": "Backend Developer",
+    "url": "https://japan-dev.com/jobs/jamm/jamm-backend-developer-n7o3sk",
+    "bucket": "Tier B: ¥7.5M+ Qualified Match",
+    "score": 74,
+    "role_category": "Backend Engineer",
+    "salary": "¥7M ~ ¥10M",
+    "yoe_min": null,
+    "skills": [
+      "go",
+      "aws",
+      "postgresql",
+      "rest",
+      "terraform"
+    ],
+    "source": "japandev"
+  },
+  {
+    "company": "Visual Alpha",
+    "title": "Senior Full-Stack Software Engineer",
+    "url": "https://www.tokyodev.com/companies/visual-alpha/jobs/senior-full-stack-software-engineer",
+    "bucket": "Tier B: ¥7.5M+ Qualified Match",
+    "score": 74,
+    "role_category": "Backend Engineer",
+    "salary": "¥6.0M–¥10.0M",
+    "yoe_min": null,
+    "skills": [
+      "python",
+      "sql",
+      "etl",
+      "aws",
+      "graphql"
+    ],
+    "source": "tokyodev"
+  },
+  {
+    "company": "Mercari",
+    "title": "Software Engineer, Backend Architect - Mercari",
+    "url": "https://apply.workable.com/j/ADF7837E4D",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 72,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "go",
+      "aws",
+      "gcp",
+      "kubernetes",
+      "docker",
+      "microservices"
+    ],
+    "source": "workable"
+  },
+  {
+    "company": "Mercari",
+    "title": "Senior Analytics Engineer - Mercari",
+    "url": "https://apply.workable.com/j/624F89F225",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 71,
+    "role_category": "Data Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "sql",
+      "bigquery",
+      "looker",
+      "data warehouse",
+      "data modeling"
+    ],
+    "source": "workable"
+  },
+  {
+    "company": "Cogent Labs",
+    "title": "Senior Software Engineer in Machine Learning",
+    "url": "https://japan-dev.com/jobs/cogent-labs/cogent-labs-senior-software-engineer-in-machine-learning-op3r7l",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 70,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "python",
+      "kafka",
+      "kubernetes",
+      "docker",
+      "microservices"
+    ],
+    "source": "japandev"
+  },
+  {
+    "company": "PayPay Card Corporation",
+    "title": "Senior Backend Engineer",
+    "url": "https://www.tokyodev.com/companies/paypay-card-corporation/jobs/senior-backend-engineer",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 70,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "java",
+      "spring boot",
+      "microservices",
+      "grpc"
+    ],
+    "source": "tokyodev"
+  },
+  {
+    "company": "Mujin",
+    "title": "Senior Cloud Platform Engineer (Go, Kubernetes)",
+    "url": "https://japan-dev.com/jobs/mujin/mujin-cloud-platform-engineer-go-kubernetes-zr66hs",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 69,
+    "role_category": "Backend Engineer",
+    "salary": "¥8M ~ ¥12M",
+    "yoe_min": null,
+    "skills": [
+      "go",
+      "aws",
+      "kubernetes",
+      "postgresql",
+      "rest"
+    ],
+    "source": "japandev"
+  },
+  {
+    "company": "Mujin",
+    "title": "Senior Backend Software Engineer (Go)",
+    "url": "https://japan-dev.com/jobs/mujin/mujin-backend-software-engineer-go-obvahu",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 69,
+    "role_category": "Backend Engineer",
+    "salary": "¥8M ~ ¥12M",
+    "yoe_min": null,
+    "skills": [
+      "go",
+      "aws",
+      "kubernetes",
+      "postgresql",
+      "graphql",
+      "data modeling"
+    ],
+    "source": "japandev"
+  },
+  {
+    "company": "MeetsMore",
+    "title": "Senior Software Engineer",
+    "url": "https://japan-dev.com/jobs/meetsmore/meetsmore-software-engineer-senior---product-lz2rfr",
+    "bucket": "Tier B: ¥7.5M+ Qualified Match",
+    "score": 69,
+    "role_category": "Backend Engineer",
+    "salary": "¥7.5M ~ ¥10M",
+    "yoe_min": null,
+    "skills": [
+      "sql",
+      "aws",
+      "gcp",
+      "docker",
+      "postgresql",
+      "redis"
+    ],
+    "source": "japandev"
+  },
+  {
+    "company": "Mercari",
+    "title": "Software Engineer, Backend (Monolith operation & Modernization) - Mercari",
+    "url": "https://apply.workable.com/j/A98ACE952E",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 68,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "go",
+      "kubernetes",
+      "terraform"
+    ],
+    "source": "workable"
+  },
+  {
+    "company": "Woven by Toyota",
+    "title": "AI Platform Engineer (MLOps/LLMOps)",
+    "url": "https://jobs.lever.co/woven-by-toyota/f2f87d9d-d94d-42fe-90ae-4f39047508f7",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 68,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": 2,
+    "skills": [
+      "python"
+    ],
+    "source": "lever"
+  },
+  {
+    "company": "Bluefield Energy",
+    "title": "Senior Software Engineer",
+    "url": "https://japan-dev.com/jobs/bluefield-energy/bluefield-energy-inc-senior-backend-engineer-v5ygie",
+    "bucket": "Tier B: ¥7.5M+ Qualified Match",
+    "score": 67,
+    "role_category": "Backend Engineer",
+    "salary": "¥6M ~ ¥15M",
+    "yoe_min": null,
+    "skills": [
+      "sql",
+      "azure",
+      "docker",
+      "rest"
+    ],
+    "source": "japandev"
+  },
+  {
+    "company": "PayPay Card",
+    "title": "AI Platform Engineer",
+    "url": "https://job-boards.greenhouse.io/paypaycard/jobs/5271910008",
+    "bucket": "Tier B: ¥7.5M+ Qualified Match",
+    "score": 65,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "kafka",
+      "aws",
+      "gcp",
+      "azure",
+      "kubernetes",
+      "terraform"
+    ],
+    "source": "greenhouse"
+  },
+  {
+    "company": "Mujin",
+    "title": "Senior Software Engineer (WES & Fleet Management)",
+    "url": "https://japan-dev.com/jobs/mujin/mujin-senior-software-engineer-wes--fm-uhpwd5",
+    "bucket": "Tier B: ¥7.5M+ Qualified Match",
+    "score": 63,
+    "role_category": "Backend Engineer",
+    "salary": "¥8M ~ ¥15M",
+    "yoe_min": null,
+    "skills": [
+      "python",
+      "docker"
+    ],
+    "source": "japandev"
+  },
+  {
+    "company": "Coupang",
+    "title": "Senior Business Analyst",
+    "url": "https://www.coupang.jobs/en/jobs/?gh_jid=7944593",
+    "bucket": "Tier B: ¥7.5M+ Qualified Match",
+    "score": 60,
+    "role_category": "Data Analyst / BI",
+    "salary": "Est. ¥11.0M–¥22.0M (Tier 1 Global Tech)",
+    "yoe_min": null,
+    "skills": [
+      "sql",
+      "tableau",
+      "looker"
+    ],
+    "source": "greenhouse"
+  },
+  {
+    "company": "Wayve AI",
+    "title": "Senior Platform Engineer, Cloud Infrastructure",
+    "url": "https://japan-dev.com/jobs/wayve-ai/wayve-ai-senior-platform-engineer-cloud-infrastructure-iqnx7z",
+    "bucket": "Tier B: ¥7.5M+ Qualified Match",
+    "score": 60,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "aws",
+      "gcp",
+      "azure",
+      "kubernetes",
+      "docker",
+      "terraform"
+    ],
+    "source": "japandev"
+  }
+]

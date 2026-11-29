@@ -1,0 +1,82 @@
+name: Daily Japan Job Scout
+
+on:
+  schedule:
+    # 08:30 JST (23:30 UTC previous day) every day
+    - cron: "30 23 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Run Japan Job Scout
+        env:
+          EXCLUDE_COMPANIES: ${{ secrets.EXCLUDE_COMPANIES }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python3 run_scout.py
+
+      - name: Commit updated DB and latest report
+        run: |
+          git config user.name "japan-job-scout[bot]"
+          git config user.email "japan-job-scout@users.noreply.github.com"
+          git add data/jobs.db reports/latest.md reports/new_matches.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: daily job scout update ($(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M JST'))"
+            git push
+          else
+            echo "No changes to commit."
+          fi
+
+      - name: Open GitHub Issue if brand-new Tier A/B jobs appeared
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - << 'PY'
+          import json, subprocess, sys
+          from datetime import datetime, timezone, timedelta
+          from pathlib import Path
+
+          new_path = Path("reports/new_matches.json")
+          items = json.loads(new_path.read_text(encoding="utf-8")) if new_path.exists() else []
+          if not items:
+              print("No new Tier A/B jobs today; skipping issue.")
+              sys.exit(0)
+
+          jst = timezone(timedelta(hours=9))
+          today = datetime.now(jst).strftime("%Y-%m-%d")
+          title = f"[{today}] {len(items)} New Qualified Tokyo Tech Jobs (¥7.5M+ English-only)"
+          lines = [
+              f"Found **{len(items)}** brand-new Tier A/B jobs matching criteria today.",
+              "",
+              "| Score | Tier | Company | Role | Salary | YoE | Skills |",
+              "| :---: | :--- | :--- | :--- | :--- | :---: | :--- |",
+          ]
+          for it in items[:30]:
+              yoe = f"{it['yoe_min']}+ yrs" if it.get("yoe_min") else "Unstated"
+              skills = ", ".join(it.get("skills") or []) or "—"
+              tier_short = "Tier A (¥10M+)" if it["bucket"].startswith("Tier A") else "Tier B (¥7.5M+)"
+              lines.append(
+                  f"| **{it['score']}** | {tier_short} | {it['company']} | [{it['title']}]({it['url']}) | {it.get('salary') or 'Unlisted'} | {yoe} | {skills} |"
+              )
+          lines.append("")
+          lines.append("Full active list: [`reports/latest.md`](../blob/main/reports/latest.md)")
+          body = "\n".join(lines)
+          subprocess.run(["gh", "issue", "create", "--title", title, "--body", body], check=True)
+          PY
