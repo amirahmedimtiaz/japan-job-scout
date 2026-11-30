@@ -1,14 +1,14 @@
 # Japan Job Scout — Live English-Only Matches
 
-**Run timestamp:** 2026-11-29 13:49 JST  
+**Run timestamp:** 2026-11-30 13:29 JST  
 **Profile criteria:** Mid-level (~3 YoE) | English-only | Floor ¥7.5M (Priority ¥10M+) | Roles: Data Engineer, Data Analyst/BI, Backend SWE
 
 ## Run Summary
-- **Raw Japan/English postings scanned:** 902 (greenhouse: 395, workable: 164, lever: 62, ashby: 90, smartrecruiters: 45, tokyodev: 63, japandev: 83, gmail_alerts: 0)
-- **Qualified deduplicated matches:** **45** (`0` newly discovered this run)
+- **Raw Japan/English postings scanned:** 899 (greenhouse: 392, workable: 164, lever: 62, ashby: 90, smartrecruiters: 45, tokyodev: 63, japandev: 83, gmail_alerts: 0)
+- **Qualified deduplicated matches:** **46** (`1` newly discovered this run)
   - **Tier A: ¥10M+ Priority Match:** 26
   - **Tier B: ¥7.5M+ Qualified Match:** 10
-  - **Tier C: Stretch / Verify Salary:** 9
+  - **Tier C: Stretch / Verify Salary:** 10
 
 ## Tier A: ¥10M+ Priority Match (26)
 
@@ -56,7 +56,7 @@
 | **60** | Coupang | [Senior Business Analyst](https://www.coupang.jobs/en/jobs/?gh_jid=7944593) | Data Analyst / BI | Est. ¥11.0M–¥22.0M (Tier 1 Global Tech) | Unstated | sql, tableau, looker | `greenhouse` |
 | **60** | Wayve AI | [Senior Platform Engineer, Cloud Infrastructure](https://japan-dev.com/jobs/wayve-ai/wayve-ai-senior-platform-engineer-cloud-infrastructure-iqnx7z) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | aws, gcp, azure, kubernetes, docker, terraform | `japandev` |
 
-## Tier C: Stretch / Verify Salary (9)
+## Tier C: Stretch / Verify Salary (10)
 
 | Score | Company | Role | Category | Salary | YoE | Matched Skills | Source |
 | :---: | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
@@ -67,13 +67,14 @@
 | **78** | Money Forward | [Tech Lead/Senior Backend Engineer (Go), Communication Platform, PPD, Tokyo](https://japan-dev.com/jobs/money-forward/money-forward-senior-backend-engineer-go-communication-platform-department-ppd-tokyo-mfxo7h) | Backend Engineer | ¥7M ~ ¥11M | 6+ yrs | go, java, sql, kafka, aws, kubernetes | `japandev` |
 | **77** | abbeal | [Data Engineer (AWS / Snowflake), Financial Services](https://japan-dev.com/jobs/abbeal/abbeal-data-engineer-aws--snowflake-financial-services-tokyo-9erha6) | Data Engineer | Unlisted | 5+ yrs | python, sql, etl, elt, dbt, snowflake | `japandev` |
 | **68** | HENNGE | [Senior Software Engineer (Python/Web Dev) - HENNGE Access Control](https://japan-dev.com/jobs/hennge/hennge-senior-software-engineer-python-lr0ht8) | Backend Engineer | ¥8.5M ~ ¥12.5M | 5+ yrs | python, aws, gcp, azure | `japandev` |
+| **67** | 🆕 AI Robot Association (AIRoA) | [Data Engineer](https://japan-dev.com/jobs/ai-robot-association/ai-robot-association-airoa-data-engineer-eem93t) | Data Engineer | Unlisted | 5+ yrs | spark, etl, elt, airflow, kafka, kubernetes | `japandev` |
 | **65** | Woven by Toyota | [Data Scientist, ML Perception & Data Pipelines](https://jobs.lever.co/woven-by-toyota/93cb7e3b-2270-4bc7-8607-77958dc277eb) | Data Analyst / BI | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 5+ yrs | python, aws, gcp, azure, kubernetes, docker | `lever` |
 | **62** | Wayve AI | [Application Software Engineer](https://japan-dev.com/jobs/wayve-ai/wayve-ai-application-software-engineer-ns0o92) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 5+ yrs | python, docker | `japandev` |
 
 ## Filtering Breakdown (Excluded Raw Postings)
 
-- Outside target role scope: 818
-- Japanese required: 16
+- Outside target role scope: 815
+- Japanese required: 15
 - Backend role with no stack overlap: 3
 - Excluded employer: 2
 
