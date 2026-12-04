@@ -1,16 +1,16 @@
 # Japan Job Scout — Live English-Only Matches
 
-**Run timestamp:** 2026-12-04 07:18 JST  
+**Run timestamp:** 2026-12-04 20:40 JST  
 **Profile criteria:** Mid-level (~3 YoE) | English-only | Floor ¥7.5M (Priority ¥10M+) | Roles: Data Engineer, Data Analyst/BI, Backend SWE
 
 ## Run Summary
-- **Raw Japan/English postings scanned:** 858 (greenhouse: 389, workable: 166, lever: 64, ashby: 85, smartrecruiters: 8, tokyodev: 64, japandev: 82, gmail_alerts: 0)
-- **Qualified deduplicated matches:** **46** (`0` newly discovered this run)
-  - **Tier A: ¥10M+ Priority Match:** 26
+- **Raw Japan/English postings scanned:** 868 (greenhouse: 393, workable: 165, lever: 66, ashby: 85, smartrecruiters: 8, tokyodev: 67, japandev: 84, gmail_alerts: 0)
+- **Qualified deduplicated matches:** **45** (`0` newly discovered this run)
+  - **Tier A: ¥10M+ Priority Match:** 25
   - **Tier B: ¥7.5M+ Qualified Match:** 10
   - **Tier C: Stretch / Verify Salary:** 10
 
-## Tier A: ¥10M+ Priority Match (26)
+## Tier A: ¥10M+ Priority Match (25)
 
 | Score | Company | Role | Category | Salary | YoE | Matched Skills | Source |
 | :---: | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
@@ -30,7 +30,6 @@
 | **76** | PayPay | [Senior Data Scientist, Credit Modeling](https://job-boards.greenhouse.io/paypay/jobs/5020968004) | Data Analyst / BI | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | python, spark, sql, bigquery, databricks, kafka | `greenhouse` |
 | **75** | Appier | [Senior Software Engineer (Ad Cloud Bidding) - Tokyo,Japan](https://job-boards.greenhouse.io/appier/jobs/8436955) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 3+ yrs | python, go | `greenhouse` |
 | **74** | Mercari | [Senior Software Engineer, Agentic AI Platform - Mercari](https://apply.workable.com/j/05994213A3) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | python, go, bigquery, kubernetes, looker, terraform | `workable` |
-| **74** | Mercari | [Senior Software Engineer, Autonomous Cloud Network - Mercari](https://apply.workable.com/j/315EC3EA7F) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | python, go, aws, gcp, kubernetes, microservices | `workable` |
 | **74** | Mercari | [Senior Software Engineer, Developer Platform Enablement - Mercari](https://apply.workable.com/j/5A5921C285) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | python, go, bigquery, kubernetes, rest, terraform | `workable` |
 | **72** | Mercari | [Software Engineer, Backend Architect - Mercari](https://apply.workable.com/j/ADF7837E4D) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | go, aws, gcp, kubernetes, docker, microservices | `workable` |
 | **71** | Mercari | [Senior Analytics Engineer - Mercari](https://apply.workable.com/j/624F89F225) | Data Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | sql, bigquery, looker, data warehouse, data modeling | `workable` |
@@ -73,7 +72,7 @@
 
 ## Filtering Breakdown (Excluded Raw Postings)
 
-- Outside target role scope: 774
+- Outside target role scope: 785
 - Japanese required: 17
 - Backend role with no stack overlap: 3
 - Excluded employer: 2
