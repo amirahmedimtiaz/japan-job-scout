@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "company": "Woven by Toyota",
+    "title": "Software Engineer - Data Acquisition",
+    "url": "https://jobs.lever.co/woven-by-toyota/5c46ddc8-a963-47f9-9138-c74c54d2414a",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 90,
+    "role_category": "Backend Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": 3,
+    "skills": [
+      "python",
+      "go",
+      "java",
+      "aws",
+      "gcp",
+      "kubernetes"
+    ],
+    "source": "lever"
+  }
+]
