@@ -1,22 +1,22 @@
 # Japan Job Scout — Live English-Only Matches
 
-**Run timestamp:** 2026-12-08 17:32 JST  
+**Run timestamp:** 2026-12-09 16:53 JST  
 **Profile criteria:** Mid-level (~3 YoE) | English-only | Floor ¥7.5M (Priority ¥10M+) | Roles: Data Engineer, Data Analyst/BI, Backend SWE
 
 ## Run Summary
-- **Raw Japan/English postings scanned:** 869 (greenhouse: 393, workable: 166, lever: 69, ashby: 86, smartrecruiters: 7, tokyodev: 66, japandev: 82, gmail_alerts: 0)
-- **Qualified deduplicated matches:** **45** (`1` newly discovered this run)
-  - **Tier A: ¥10M+ Priority Match:** 26
+- **Raw Japan/English postings scanned:** 857 (greenhouse: 386, workable: 166, lever: 66, ashby: 85, smartrecruiters: 7, tokyodev: 66, japandev: 81, gmail_alerts: 0)
+- **Qualified deduplicated matches:** **44** (`0` newly discovered this run)
+  - **Tier A: ¥10M+ Priority Match:** 25
   - **Tier B: ¥7.5M+ Qualified Match:** 9
   - **Tier C: Stretch / Verify Salary:** 10
 
-## Tier A: ¥10M+ Priority Match (26)
+## Tier A: ¥10M+ Priority Match (25)
 
 | Score | Company | Role | Category | Salary | YoE | Matched Skills | Source |
 | :---: | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
 | **91** | PayPay | [Backend Engineer](https://job-boards.greenhouse.io/paypay/jobs/5683668004) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 4+ yrs | python, go, java, spring boot, spark, bigquery | `greenhouse` |
 | **90** | PayPay | [Cloud Platform Engineer (DB Specialist)](https://job-boards.greenhouse.io/paypay/jobs/4919371004) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 3+ yrs | python, go, sql, aws, kubernetes, docker | `greenhouse` |
-| **90** | 🆕 Woven by Toyota | [Software Engineer - Data Acquisition](https://jobs.lever.co/woven-by-toyota/5c46ddc8-a963-47f9-9138-c74c54d2414a) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 3+ yrs | python, go, java, aws, gcp, kubernetes | `lever` |
+| **90** | Woven by Toyota | [Software Engineer - Data Acquisition](https://jobs.lever.co/woven-by-toyota/5c46ddc8-a963-47f9-9138-c74c54d2414a) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 3+ yrs | python, go, java, aws, gcp, kubernetes | `lever` |
 | **88** | Wayve AI | [Data Engineer, Application Software](https://japan-dev.com/jobs/wayve-ai/wayve-ai-data-engineer-application-software-tlpeh1) | Data Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | python, spark, sql, pyspark, airflow, data pipeline | `japandev` |
 | **85** | HENNGE | [Senior Software Engineer (Backend/Infrastructure) - HENNGE Secure Transfer](https://japan-dev.com/jobs/hennge/hennge-senior-software-engineer-backend--infrastructure---hennge-secure-transfer-w89j99) | Backend Engineer | ¥8.5M ~ ¥12.5M | 3+ yrs | python, go, aws, kubernetes, postgresql, terraform | `japandev` |
 | **83** | Woven by Toyota | [ML Platform Engineer, AD/ADAS](https://jobs.lever.co/woven-by-toyota/91b6634f-8266-4861-b6ca-573028b0f4a4) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 3+ yrs | python, spark, airflow, snowflake, aws, kubernetes | `lever` |
@@ -35,7 +35,6 @@
 | **72** | Mercari | [Software Engineer, Backend Architect - Mercari](https://apply.workable.com/j/ADF7837E4D) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | go, aws, gcp, kubernetes, docker, microservices | `workable` |
 | **71** | Mercari | [Senior Analytics Engineer - Mercari](https://apply.workable.com/j/624F89F225) | Data Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | sql, bigquery, looker, data warehouse, data modeling | `workable` |
 | **70** | PayPay Card Corporation | [Senior Backend Engineer](https://www.tokyodev.com/companies/paypay-card-corporation/jobs/senior-backend-engineer) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | java, spring boot, microservices, grpc | `tokyodev` |
-| **70** | Sakana AI | [Software Engineer (Product)](https://japan-dev.com/jobs/sakana-ai/sakana-ai-software-engineer-product-igixug) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 3+ yrs | python, docker | `japandev` |
 | **69** | Mujin | [Senior Cloud Platform Engineer (Go, Kubernetes)](https://japan-dev.com/jobs/mujin/mujin-cloud-platform-engineer-go-kubernetes-zr66hs) | Backend Engineer | ¥8M ~ ¥12M | Unstated | go, aws, kubernetes, postgresql, rest | `japandev` |
 | **69** | Mujin | [Senior Backend Software Engineer (Go)](https://japan-dev.com/jobs/mujin/mujin-backend-software-engineer-go-obvahu) | Backend Engineer | ¥8M ~ ¥12M | Unstated | go, aws, kubernetes, postgresql, graphql, data modeling | `japandev` |
 | **68** | Mercari | [Software Engineer, Backend (Monolith operation & Modernization) - Mercari](https://apply.workable.com/j/A98ACE952E) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | go, kubernetes, terraform | `workable` |
@@ -72,8 +71,8 @@
 
 ## Filtering Breakdown (Excluded Raw Postings)
 
-- Outside target role scope: 787
-- Japanese required: 17
+- Outside target role scope: 775
+- Japanese required: 18
 - Backend role with no stack overlap: 2
 - Excluded employer: 2
 
