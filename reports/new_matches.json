@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "company": "Treasure AI",
+    "title": "Senior Software Engineer - Realtime and Personalization Team（2 Headcounts）",
+    "url": "https://japan-dev.com/jobs/treasure-data/treasure-ai-senior-software-engineer---realtime-and-personalization-team-5s4eoc",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 79,
+    "role_category": "Backend Engineer",
+    "salary": "¥9.9M ~ ¥13.2M",
+    "yoe_min": null,
+    "skills": [
+      "go",
+      "java",
+      "aws",
+      "gcp",
+      "azure",
+      "microservices"
+    ],
+    "source": "japandev"
+  }
+]
