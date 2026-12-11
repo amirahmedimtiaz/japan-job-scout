@@ -1,11 +1,11 @@
 # Japan Job Scout — Live English-Only Matches
 
-**Run timestamp:** 2026-12-10 20:31 JST  
+**Run timestamp:** 2026-12-11 21:16 JST  
 **Profile criteria:** Mid-level (~3 YoE) | English-only | Floor ¥7.5M (Priority ¥10M+) | Roles: Data Engineer, Data Analyst/BI, Backend SWE
 
 ## Run Summary
-- **Raw Japan/English postings scanned:** 854 (greenhouse: 385, workable: 168, lever: 65, ashby: 83, smartrecruiters: 7, tokyodev: 68, japandev: 78, gmail_alerts: 0)
-- **Qualified deduplicated matches:** **48** (`3` newly discovered this run)
+- **Raw Japan/English postings scanned:** 859 (greenhouse: 387, workable: 171, lever: 65, ashby: 83, smartrecruiters: 8, tokyodev: 67, japandev: 78, gmail_alerts: 0)
+- **Qualified deduplicated matches:** **48** (`0` newly discovered this run)
   - **Tier A: ¥10M+ Priority Match:** 27
   - **Tier B: ¥7.5M+ Qualified Match:** 9
   - **Tier C: Stretch / Verify Salary:** 12
@@ -25,7 +25,7 @@
 | **79** | PayPay | [Backend Engineer (Core Banking & Product Features)](https://japan-dev.com/jobs/paypay/paypay-backend-engineer-core-banking--product-features-l4fzf4) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | java, spring boot, kafka, aws, kubernetes, docker | `japandev` |
 | **79** | PayPay Card | [Platform Engineer](https://job-boards.greenhouse.io/paypaycard/jobs/4677658008) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | python, go, kafka, aws, gcp, azure | `greenhouse` |
 | **79** | PayPay Card Corporation | [Backend Engineer](https://www.tokyodev.com/companies/paypay-card-corporation/jobs/backend-engineer) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | java, spring boot, kafka, aws, microservices, grpc | `tokyodev` |
-| **79** | 🆕 Treasure AI | [Senior Software Engineer - Realtime and Personalization Team（2 Headcounts）](https://japan-dev.com/jobs/treasure-data/treasure-ai-senior-software-engineer---realtime-and-personalization-team-5s4eoc) | Backend Engineer | ¥9.9M ~ ¥13.2M | Unstated | go, java, aws, gcp, azure, microservices | `japandev` |
+| **79** | Treasure AI | [Senior Software Engineer - Realtime and Personalization Team（2 Headcounts）](https://japan-dev.com/jobs/treasure-data/treasure-ai-senior-software-engineer---realtime-and-personalization-team-5s4eoc) | Backend Engineer | ¥9.9M ~ ¥13.2M | Unstated | go, java, aws, gcp, azure, microservices | `japandev` |
 | **78** | Appier | [Data Scientist, Analytics - Tokyo,Japan.](https://job-boards.greenhouse.io/appier/jobs/8179099) | Data Analyst / BI | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 3+ yrs | python, sql, pyspark, tableau, looker | `greenhouse` |
 | **77** | Mujin | [Platform Engineer](https://japan-dev.com/jobs/mujin/mujin-platform-engineer-2be9pm) | Backend Engineer | ¥8M ~ ¥11M | Unstated | python, go, kubernetes, docker | `japandev` |
 | **76** | PayPay | [Senior Data Scientist, Credit Modeling](https://job-boards.greenhouse.io/paypay/jobs/5020968004) | Data Analyst / BI | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | python, spark, sql, bigquery, databricks, kafka | `greenhouse` |
@@ -67,15 +67,15 @@
 | **77** | abbeal | [Data Engineer (AWS / Snowflake), Financial Services](https://japan-dev.com/jobs/abbeal/abbeal-data-engineer-aws--snowflake-financial-services-tokyo-9erha6) | Data Engineer | Unlisted | 5+ yrs | python, sql, etl, elt, dbt, snowflake | `japandev` |
 | **69** | Woven by Toyota | [Backend Software Engineer, Robot Platform Software](https://jobs.lever.co/woven-by-toyota/d584f5a4-a639-4987-a609-04d9037ece60) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 5+ yrs | java, spring boot, docker | `lever` |
 | **68** | HENNGE | [Senior Software Engineer (Python/Web Dev) - HENNGE Access Control](https://japan-dev.com/jobs/hennge/hennge-senior-software-engineer-python-lr0ht8) | Backend Engineer | ¥8.5M ~ ¥12.5M | 5+ yrs | python, aws, gcp, azure | `japandev` |
-| **68** | 🆕 Money Forward | [Senior Software Engineer (Ruby), Accounting Development Division, Tokyo](https://www.tokyodev.com/companies/moneyforward/jobs/senior-software-engineer-ruby-accounting-development-division-tokyo) | Backend Engineer | ¥9.0M–¥12.0M | 5+ yrs | go, aws, docker, mysql | `tokyodev` |
-| **68** | 🆕 Money Forward | [Senior Software Engineer, Accounting Development Division, Tokyo](https://japan-dev.com/jobs/money-forward/money-forward-senior-software-engineer--accounting-development-division-tokyo-veh5rb) | Backend Engineer | ¥9M ~ ¥12M | 5+ yrs | go, aws, docker, mysql | `japandev` |
+| **68** | Money Forward | [Senior Software Engineer (Ruby), Accounting Development Division, Tokyo](https://www.tokyodev.com/companies/moneyforward/jobs/senior-software-engineer-ruby-accounting-development-division-tokyo) | Backend Engineer | ¥9.0M–¥12.0M | 5+ yrs | go, aws, docker, mysql | `tokyodev` |
+| **68** | Money Forward | [Senior Software Engineer, Accounting Development Division, Tokyo](https://japan-dev.com/jobs/money-forward/money-forward-senior-software-engineer--accounting-development-division-tokyo-veh5rb) | Backend Engineer | ¥9M ~ ¥12M | 5+ yrs | go, aws, docker, mysql | `japandev` |
 | **67** | AI Robot Association (AIRoA) | [Data Engineer](https://japan-dev.com/jobs/ai-robot-association/ai-robot-association-airoa-data-engineer-eem93t) | Data Engineer | Unlisted | 5+ yrs | spark, etl, elt, airflow, kafka, kubernetes | `japandev` |
 | **65** | Woven by Toyota | [Data Scientist, ML Perception & Data Pipelines](https://jobs.lever.co/woven-by-toyota/93cb7e3b-2270-4bc7-8607-77958dc277eb) | Data Analyst / BI | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 5+ yrs | python, aws, gcp, azure, kubernetes, docker | `lever` |
 | **62** | Wayve AI | [Application Software Engineer](https://japan-dev.com/jobs/wayve-ai/wayve-ai-application-software-engineer-ns0o92) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 5+ yrs | python, docker | `japandev` |
 
 ## Filtering Breakdown (Excluded Raw Postings)
 
-- Outside target role scope: 771
+- Outside target role scope: 776
 - Japanese required: 18
 - Backend role with no stack overlap: 2
 - Excluded employer: 1
