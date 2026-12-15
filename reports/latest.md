@@ -1,16 +1,16 @@
 # Japan Job Scout — Live English-Only Matches
 
-**Run timestamp:** 2026-12-14 19:58 JST  
+**Run timestamp:** 2026-12-16 01:58 JST  
 **Profile criteria:** Mid-level (~3 YoE) | English-only | Floor ¥7.5M (Priority ¥10M+) | Roles: Data Engineer, Data Analyst/BI, Backend SWE
 
 ## Run Summary
-- **Raw Japan/English postings scanned:** 858 (greenhouse: 385, workable: 169, lever: 68, ashby: 82, smartrecruiters: 8, tokyodev: 67, japandev: 79, gmail_alerts: 0)
-- **Qualified deduplicated matches:** **48** (`0` newly discovered this run)
-  - **Tier A: ¥10M+ Priority Match:** 27
+- **Raw Japan/English postings scanned:** 864 (greenhouse: 384, workable: 170, lever: 67, ashby: 87, smartrecruiters: 8, tokyodev: 67, japandev: 81, gmail_alerts: 0)
+- **Qualified deduplicated matches:** **48** (`1` newly discovered this run)
+  - **Tier A: ¥10M+ Priority Match:** 26
   - **Tier B: ¥7.5M+ Qualified Match:** 9
-  - **Tier C: Stretch / Verify Salary:** 12
+  - **Tier C: Stretch / Verify Salary:** 13
 
-## Tier A: ¥10M+ Priority Match (27)
+## Tier A: ¥10M+ Priority Match (26)
 
 | Score | Company | Role | Category | Salary | YoE | Matched Skills | Source |
 | :---: | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
@@ -37,10 +37,9 @@
 | **71** | Mercari | [Senior Analytics Engineer - Mercari](https://apply.workable.com/j/624F89F225) | Data Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | sql, bigquery, looker, data warehouse, data modeling | `workable` |
 | **70** | PayPay Card Corporation | [Senior Backend Engineer](https://www.tokyodev.com/companies/paypay-card-corporation/jobs/senior-backend-engineer) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | java, spring boot, microservices, grpc | `tokyodev` |
 | **70** | Sakana AI | [Software Engineer (Product)](https://japan-dev.com/jobs/sakana-ai/sakana-ai-software-engineer-product-igixug) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 3+ yrs | python, docker | `japandev` |
-| **69** | Mujin | [Senior Cloud Platform Engineer (Go, Kubernetes)](https://japan-dev.com/jobs/mujin/mujin-cloud-platform-engineer-go-kubernetes-zr66hs) | Backend Engineer | ¥8M ~ ¥12M | Unstated | go, aws, kubernetes, postgresql, rest | `japandev` |
-| **69** | Mujin | [Senior Backend Software Engineer (Go)](https://japan-dev.com/jobs/mujin/mujin-backend-software-engineer-go-obvahu) | Backend Engineer | ¥8M ~ ¥12M | Unstated | go, aws, kubernetes, postgresql, graphql, data modeling | `japandev` |
+| **69** | Mujin | [Senior Cloud Platform Engineer (Go, Kubernetes)](https://japan-dev.com/jobs/mujin/mujin-cloud-platform-engineer-go-kubernetes-zr66hs) | Backend Engineer | ¥9M ~ ¥12M | Unstated | go, aws, kubernetes, postgresql, rest | `japandev` |
+| **69** | Mujin | [Senior Backend Software Engineer (Go)](https://japan-dev.com/jobs/mujin/mujin-backend-software-engineer-go-obvahu) | Backend Engineer | ¥9M ~ ¥12M | Unstated | go, aws, kubernetes, postgresql, graphql, data modeling | `japandev` |
 | **68** | Mercari | [Software Engineer, Backend (Monolith operation & Modernization) - Mercari](https://apply.workable.com/j/A98ACE952E) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | go, kubernetes, terraform | `workable` |
-| **68** | Woven by Toyota | [AI Platform Engineer (MLOps/LLMOps)](https://jobs.lever.co/woven-by-toyota/f2f87d9d-d94d-42fe-90ae-4f39047508f7) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 2+ yrs | python | `lever` |
 
 ## Tier B: ¥7.5M+ Qualified Match (9)
 
@@ -56,7 +55,7 @@
 | **63** | Mujin | [Senior Software Engineer (WES & Fleet Management)](https://japan-dev.com/jobs/mujin/mujin-senior-software-engineer-wes--fm-uhpwd5) | Backend Engineer | ¥8M ~ ¥15M | Unstated | python, docker | `japandev` |
 | **60** | Coupang | [Senior Business Analyst](https://www.coupang.jobs/en/jobs/?gh_jid=7944593) | Data Analyst / BI | Est. ¥11.0M–¥22.0M (Tier 1 Global Tech) | Unstated | sql, tableau, looker | `greenhouse` |
 
-## Tier C: Stretch / Verify Salary (12)
+## Tier C: Stretch / Verify Salary (13)
 
 | Score | Company | Role | Category | Salary | YoE | Matched Skills | Source |
 | :---: | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
@@ -70,12 +69,13 @@
 | **68** | Money Forward | [Senior Software Engineer (Ruby), Accounting Development Division, Tokyo](https://www.tokyodev.com/companies/moneyforward/jobs/senior-software-engineer-ruby-accounting-development-division-tokyo) | Backend Engineer | ¥9.0M–¥12.0M | 5+ yrs | go, aws, docker, mysql | `tokyodev` |
 | **68** | Money Forward | [Senior Software Engineer, Accounting Development Division, Tokyo](https://japan-dev.com/jobs/money-forward/money-forward-senior-software-engineer--accounting-development-division-tokyo-veh5rb) | Backend Engineer | ¥9M ~ ¥12M | 5+ yrs | go, aws, docker, mysql | `japandev` |
 | **67** | AI Robot Association (AIRoA) | [Data Engineer](https://japan-dev.com/jobs/ai-robot-association/ai-robot-association-airoa-data-engineer-eem93t) | Data Engineer | Unlisted | 5+ yrs | spark, etl, elt, airflow, kafka, kubernetes | `japandev` |
+| **66** | 🆕 DeepX | [Senior Platform Engineer](https://japan-dev.com/jobs/deepx/deepx-senior-platform-engineer-xw00gy) | Backend Engineer | Unlisted | 5+ yrs | python, kafka, aws, azure, kubernetes, docker | `japandev` |
 | **65** | Woven by Toyota | [Data Scientist, ML Perception & Data Pipelines](https://jobs.lever.co/woven-by-toyota/93cb7e3b-2270-4bc7-8607-77958dc277eb) | Data Analyst / BI | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 5+ yrs | python, aws, gcp, azure, kubernetes, docker | `lever` |
 | **62** | Wayve AI | [Application Software Engineer](https://japan-dev.com/jobs/wayve-ai/wayve-ai-application-software-engineer-ns0o92) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 5+ yrs | python, docker | `japandev` |
 
 ## Filtering Breakdown (Excluded Raw Postings)
 
-- Outside target role scope: 775
+- Outside target role scope: 780
 - Japanese required: 18
 - Backend role with no stack overlap: 2
 - Excluded employer: 1
