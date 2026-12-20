@@ -1,10 +1,10 @@
 # Japan Job Scout — Live English-Only Matches
 
-**Run timestamp:** 2026-12-19 11:32 JST  
+**Run timestamp:** 2026-12-20 11:16 JST  
 **Profile criteria:** Mid-level (~3 YoE) | English-only | Floor ¥7.5M (Priority ¥10M+) | Roles: Data Engineer, Data Analyst/BI, Backend SWE
 
 ## Run Summary
-- **Raw Japan/English postings scanned:** 862 (greenhouse: 381, workable: 170, lever: 73, ashby: 86, smartrecruiters: 7, tokyodev: 63, japandev: 82, gmail_alerts: 0)
+- **Raw Japan/English postings scanned:** 861 (greenhouse: 380, workable: 170, lever: 73, ashby: 86, smartrecruiters: 7, tokyodev: 63, japandev: 82, gmail_alerts: 0)
 - **Qualified deduplicated matches:** **48** (`0` newly discovered this run)
   - **Tier A: ¥10M+ Priority Match:** 26
   - **Tier B: ¥7.5M+ Qualified Match:** 9
@@ -75,7 +75,7 @@
 
 ## Filtering Breakdown (Excluded Raw Postings)
 
-- Outside target role scope: 781
+- Outside target role scope: 780
 - Japanese required: 15
 - Backend role with no stack overlap: 2
 - Excluded employer: 1
