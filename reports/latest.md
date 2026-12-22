@@ -1,16 +1,16 @@
 # Japan Job Scout — Live English-Only Matches
 
-**Run timestamp:** 2026-12-21 11:32 JST  
+**Run timestamp:** 2026-12-22 13:05 JST  
 **Profile criteria:** Mid-level (~3 YoE) | English-only | Floor ¥7.5M (Priority ¥10M+) | Roles: Data Engineer, Data Analyst/BI, Backend SWE
 
 ## Run Summary
-- **Raw Japan/English postings scanned:** 865 (greenhouse: 381, workable: 170, lever: 73, ashby: 86, smartrecruiters: 7, tokyodev: 63, japandev: 85, gmail_alerts: 0)
-- **Qualified deduplicated matches:** **48** (`0` newly discovered this run)
-  - **Tier A: ¥10M+ Priority Match:** 26
+- **Raw Japan/English postings scanned:** 861 (greenhouse: 377, workable: 170, lever: 73, ashby: 88, smartrecruiters: 7, tokyodev: 63, japandev: 83, gmail_alerts: 0)
+- **Qualified deduplicated matches:** **47** (`0` newly discovered this run)
+  - **Tier A: ¥10M+ Priority Match:** 25
   - **Tier B: ¥7.5M+ Qualified Match:** 9
   - **Tier C: Stretch / Verify Salary:** 13
 
-## Tier A: ¥10M+ Priority Match (26)
+## Tier A: ¥10M+ Priority Match (25)
 
 | Score | Company | Role | Category | Salary | YoE | Matched Skills | Source |
 | :---: | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
@@ -36,9 +36,8 @@
 | **72** | Mercari | [Software Engineer, Backend Architect - Mercari](https://apply.workable.com/j/ADF7837E4D) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | go, aws, gcp, kubernetes, docker, microservices | `workable` |
 | **71** | Mercari | [Senior Analytics Engineer - Mercari](https://apply.workable.com/j/624F89F225) | Data Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | sql, bigquery, looker, data warehouse, data modeling | `workable` |
 | **70** | PayPay Card Corporation | [Senior Backend Engineer](https://www.tokyodev.com/companies/paypay-card-corporation/jobs/senior-backend-engineer) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | java, spring boot, microservices, grpc | `tokyodev` |
-| **70** | Sakana AI | [Software Engineer (Product)](https://japan-dev.com/jobs/sakana-ai/sakana-ai-software-engineer-product-igixug) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 3+ yrs | python, docker | `japandev` |
-| **69** | Mujin | [Senior Cloud Platform Engineer (Go, Kubernetes)](https://japan-dev.com/jobs/mujin/mujin-cloud-platform-engineer-go-kubernetes-zr66hs) | Backend Engineer | ¥9M ~ ¥12M | Unstated | go, aws, kubernetes, postgresql, rest | `japandev` |
-| **69** | Mujin | [Senior Backend Software Engineer (Go)](https://japan-dev.com/jobs/mujin/mujin-backend-software-engineer-go-obvahu) | Backend Engineer | ¥9M ~ ¥12M | Unstated | go, aws, kubernetes, postgresql, graphql, data modeling | `japandev` |
+| **69** | Mujin | [Senior Cloud Platform Engineer (Go, Kubernetes)](https://japan-dev.com/jobs/mujin/mujin-cloud-platform-engineer-go-kubernetes-zr66hs) | Backend Engineer | ¥8M ~ ¥12M | Unstated | go, aws, kubernetes, postgresql, rest | `japandev` |
+| **69** | Mujin | [Senior Backend Software Engineer (Go)](https://japan-dev.com/jobs/mujin/mujin-backend-software-engineer-go-obvahu) | Backend Engineer | ¥8M ~ ¥12M | Unstated | go, aws, kubernetes, postgresql, graphql, data modeling | `japandev` |
 | **68** | Mercari | [Software Engineer, Backend (Monolith operation & Modernization) - Mercari](https://apply.workable.com/j/A98ACE952E) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | go, kubernetes, terraform | `workable` |
 
 ## Tier B: ¥7.5M+ Qualified Match (9)
@@ -75,7 +74,7 @@
 
 ## Filtering Breakdown (Excluded Raw Postings)
 
-- Outside target role scope: 784
+- Outside target role scope: 781
 - Japanese required: 15
 - Backend role with no stack overlap: 2
 - Excluded employer: 1
