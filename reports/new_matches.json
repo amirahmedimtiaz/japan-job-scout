@@ -1,17 +1,21 @@
 [
   {
-    "company": "Coupang",
-    "title": "Data Analyst – Business Intelligence & AI Automation",
-    "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8508658",
+    "company": "Woven by Toyota",
+    "title": "Data Engineer, Arene (FY27 Internship)",
+    "url": "https://jobs.lever.co/woven-by-toyota/53a909f7-fa9e-46dd-8fec-b9cb0a1f8dd3",
     "bucket": "Tier A: ¥10M+ Priority Match",
-    "score": 72,
-    "role_category": "Data Analyst / BI",
-    "salary": "Est. ¥11.0M–¥22.0M (Tier 1 Global Tech)",
-    "yoe_min": 3,
+    "score": 90,
+    "role_category": "Data Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
     "skills": [
       "python",
-      "sql"
+      "java",
+      "sql",
+      "kafka",
+      "aws",
+      "gcp"
     ],
-    "source": "greenhouse"
+    "source": "lever"
   }
 ]
