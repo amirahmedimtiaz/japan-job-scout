@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "company": "Axelspace",
+    "title": "Data Scientist / ML Engineer",
+    "url": "https://japan-dev.com/jobs/axelspace/axelspace-data-scientist--ml-engineer-3gjkk8",
+    "bucket": "Tier B: ¥7.5M+ Qualified Match",
+    "score": 72,
+    "role_category": "Data Analyst / BI",
+    "salary": "¥6M ~ ¥9M",
+    "yoe_min": 3,
+    "skills": [
+      "python",
+      "aws",
+      "docker",
+      "data pipeline",
+      "terraform"
+    ],
+    "source": "japandev"
+  }
+]
