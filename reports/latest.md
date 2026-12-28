@@ -1,6 +1,6 @@
 # Japan Job Scout — Live English-Only Matches
 
-**Run timestamp:** 2026-12-27 11:46 JST  
+**Run timestamp:** 2026-12-28 12:10 JST  
 **Profile criteria:** Mid-level (~3 YoE) | English-only | Floor ¥7.5M (Priority ¥10M+) | Roles: Data Engineer, Data Analyst/BI, Backend SWE
 
 ## Run Summary
