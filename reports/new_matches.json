@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "company": "Woven by Toyota",
+    "title": "Data Engineer, Data and Model Enablement (FY27 Internship)",
+    "url": "https://jobs.lever.co/woven-by-toyota/75a328dd-3cc4-4fd9-ac35-d5cd2cfa5ad8",
+    "bucket": "Tier A: ¥10M+ Priority Match",
+    "score": 79,
+    "role_category": "Data Engineer",
+    "salary": "Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech)",
+    "yoe_min": null,
+    "skills": [
+      "python",
+      "sql",
+      "bigquery",
+      "aws"
+    ],
+    "source": "lever"
+  }
+]

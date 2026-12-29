@@ -1,16 +1,16 @@
 # Japan Job Scout — Live English-Only Matches
 
-**Run timestamp:** 2026-12-28 12:10 JST  
+**Run timestamp:** 2026-12-29 13:51 JST  
 **Profile criteria:** Mid-level (~3 YoE) | English-only | Floor ¥7.5M (Priority ¥10M+) | Roles: Data Engineer, Data Analyst/BI, Backend SWE
 
 ## Run Summary
-- **Raw Japan/English postings scanned:** 862 (greenhouse: 376, workable: 171, lever: 80, ashby: 85, smartrecruiters: 6, tokyodev: 63, japandev: 81, gmail_alerts: 0)
-- **Qualified deduplicated matches:** **48** (`0` newly discovered this run)
-  - **Tier A: ¥10M+ Priority Match:** 26
+- **Raw Japan/English postings scanned:** 865 (greenhouse: 376, workable: 171, lever: 84, ashby: 85, smartrecruiters: 6, tokyodev: 62, japandev: 81, gmail_alerts: 0)
+- **Qualified deduplicated matches:** **49** (`1` newly discovered this run)
+  - **Tier A: ¥10M+ Priority Match:** 27
   - **Tier B: ¥7.5M+ Qualified Match:** 8
   - **Tier C: Stretch / Verify Salary:** 14
 
-## Tier A: ¥10M+ Priority Match (26)
+## Tier A: ¥10M+ Priority Match (27)
 
 | Score | Company | Role | Category | Salary | YoE | Matched Skills | Source |
 | :---: | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
@@ -25,6 +25,7 @@
 | **79** | PayPay | [Cloud Platform Engineer](https://job-boards.greenhouse.io/paypay/jobs/5471535004) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | python, go, aws, gcp, azure, kubernetes | `greenhouse` |
 | **79** | PayPay | [Backend Engineer (Core Banking & Product Features)](https://japan-dev.com/jobs/paypay/paypay-backend-engineer-core-banking--product-features-l4fzf4) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | java, spring boot, kafka, aws, kubernetes, docker | `japandev` |
 | **79** | PayPay Card | [Platform Engineer](https://job-boards.greenhouse.io/paypaycard/jobs/4677658008) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | python, go, kafka, aws, gcp, azure | `greenhouse` |
+| **79** | 🆕 Woven by Toyota | [Data Engineer, Data and Model Enablement (FY27 Internship)](https://jobs.lever.co/woven-by-toyota/75a328dd-3cc4-4fd9-ac35-d5cd2cfa5ad8) | Data Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | python, sql, bigquery, aws | `lever` |
 | **79** | Treasure AI | [Senior Software Engineer - Realtime and Personalization Team（2 Headcounts）](https://japan-dev.com/jobs/treasure-data/treasure-ai-senior-software-engineer---realtime-and-personalization-team-5s4eoc) | Backend Engineer | ¥9.9M ~ ¥13.2M | Unstated | go, java, aws, gcp, azure, microservices | `japandev` |
 | **78** | Appier | [Data Scientist, Analytics - Tokyo,Japan.](https://job-boards.greenhouse.io/appier/jobs/8179099) | Data Analyst / BI | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | 3+ yrs | python, sql, pyspark, tableau, looker | `greenhouse` |
 | **77** | Mujin | [Platform Engineer](https://japan-dev.com/jobs/mujin/mujin-platform-engineer-2be9pm) | Backend Engineer | ¥8M ~ ¥11M | Unstated | python, go, kubernetes, docker | `japandev` |
@@ -45,10 +46,10 @@
 
 | Score | Company | Role | Category | Salary | YoE | Matched Skills | Source |
 | :---: | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
+| **75** | Axelspace | [Data Scientist / ML Engineer](https://japan-dev.com/jobs/axelspace/axelspace-data-scientist--ml-engineer-3gjkk8) | Data Analyst / BI | ¥6M ~ ¥9M | 3+ yrs | python, aws, docker, data pipeline, terraform | `japandev` |
 | **75** | Lunaris | [Software Engineer](https://www.tokyodev.com/companies/lunaris/jobs/software-engineer) | Backend Engineer | ¥4.5M–¥8.0M | 2+ yrs | sql, aws, gcp, azure, postgresql | `tokyodev` |
 | **74** | Jamm | [Backend Developer](https://japan-dev.com/jobs/jamm/jamm-backend-developer-n7o3sk) | Backend Engineer | ¥7M ~ ¥10M | Unstated | go, aws, postgresql, rest, terraform | `japandev` |
 | **74** | Visual Alpha | [Senior Full-Stack Software Engineer](https://www.tokyodev.com/companies/visual-alpha/jobs/senior-full-stack-software-engineer) | Backend Engineer | ¥6.0M–¥10.0M | Unstated | python, sql, etl, aws, graphql | `tokyodev` |
-| **72** | Axelspace | [Data Scientist / ML Engineer](https://japan-dev.com/jobs/axelspace/axelspace-data-scientist--ml-engineer-3gjkk8) | Data Analyst / BI | ¥6M ~ ¥9M | 3+ yrs | python, aws, docker, data pipeline, terraform | `japandev` |
 | **69** | MeetsMore | [Senior Software Engineer](https://www.tokyodev.com/companies/meetsmore/jobs/senior-software-engineer) | Backend Engineer | ¥6.5M–¥10.4M | Unstated | sql, aws, gcp, docker, postgresql, redis | `tokyodev` |
 | **65** | PayPay Card | [AI Platform Engineer](https://job-boards.greenhouse.io/paypaycard/jobs/5271910008) | Backend Engineer | Est. ¥8.5M–¥15.0M (Tier 2 International Japan Tech) | Unstated | kafka, aws, gcp, azure, kubernetes, terraform | `greenhouse` |
 | **63** | Mujin | [Senior Software Engineer (WES & Fleet Management)](https://japan-dev.com/jobs/mujin/mujin-senior-software-engineer-wes--fm-uhpwd5) | Backend Engineer | ¥8M ~ ¥15M | Unstated | python, docker | `japandev` |
@@ -75,7 +76,7 @@
 
 ## Filtering Breakdown (Excluded Raw Postings)
 
-- Outside target role scope: 781
+- Outside target role scope: 783
 - Japanese required: 15
 - Backend role with no stack overlap: 2
 - Excluded employer: 1
